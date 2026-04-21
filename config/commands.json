@@ -1,0 +1,81 @@
+{
+  "open_chrome": {
+    "safe": true,
+    "synonyms": ["open chrome", "chrome", "start chrome", "launch chrome", "grow", "glow"]
+  },
+  "open_brave": {
+    "safe": true,
+    "synonyms": ["open brave", "brave", "start brave"]
+  },
+  "open_vscode": {
+    "safe": true,
+    "synonyms": ["open vs code", "open vscode", "vs code", "vscode", "open code", "start code"]
+  },
+  "open_explorer": {
+    "safe": true,
+    "synonyms": ["open explorer", "file explorer", "open files", "open folder"]
+  },
+  "open_notepad": {
+    "safe": true,
+    "synonyms": ["open notepad", "notepad", "start notepad"]
+  },
+  "open_calc": {
+    "safe": true,
+    "synonyms": ["open calculator", "calculator", "calc", "start calculator"]
+  },
+  "open_telegram": {
+    "safe": true,
+    "synonyms": ["open telegram", "telegram", "start telegram"]
+  },
+  "open_youtube": {
+    "safe": true,
+    "synonyms": ["open youtube", "youtube", "start youtube"]
+  },
+  "open_google": {
+    "safe": true,
+    "synonyms": ["open google", "google", "search google"]
+  },
+
+  "close_chrome": {
+    "safe": true,
+    "synonyms": ["close chrome", "chrome close", "band chrome", "stop chrome"]
+  },
+  "close_brave": {
+    "safe": true,
+    "synonyms": ["close brave", "brave close", "band brave"]
+  },
+  "close_vscode": {
+    "safe": true,
+    "synonyms": ["close vscode", "close vs code", "band vscode", "band code", "stop code"]
+  },
+  "close_explorer": {
+    "safe": true,
+    "synonyms": ["close explorer", "close file explorer", "band explorer"]
+  },
+  "close_notepad": {
+    "safe": true,
+    "synonyms": ["close notepad", "band notepad"]
+  },
+  "close_calc": {
+    "safe": true,
+    "synonyms": ["close calculator", "close calc", "band calculator"]
+  },
+  "close_telegram": {
+    "safe": true,
+    "synonyms": ["close telegram", "band telegram"]
+  },
+
+  "lock_screen": {
+    "safe": true,
+    "synonyms": ["lock screen", "lock pc", "lock system"]
+  },
+
+  "restart": {
+    "safe": false,
+    "synonyms": ["restart", "restart pc", "reboot system"]
+  },
+  "shutdown": {
+    "safe": false,
+    "synonyms": ["shutdown", "shutdown pc", "power off", "turn off"]
+  }
+}

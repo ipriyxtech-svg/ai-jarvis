@@ -1,0 +1,19 @@
+{
+  "wakeWord": "jarvis",
+  "wakeEnabled": true,
+
+  "wakeWindowSeconds": 10,
+
+  "listenSeconds": 2.5,
+
+  "deviceIndex": null,
+
+  "safeMode": true,
+  "autoAllowSafeCommands": true,
+
+  "modelDir": "./vosk-model-small-en-us-0.15",
+
+  "enableTTS": true,
+
+  "serverHttpUrl": "http://localhost:8787"
+}
