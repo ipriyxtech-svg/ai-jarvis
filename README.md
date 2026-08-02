@@ -1,55 +1,122 @@
-# Jarvis Full Device Assistant
+<div align="center">
 
-A voice-controlled AI assistant for Windows that can control your PC through voice commands. Built with Python (client) and Node.js (server).
+# 🤖 AI Jarvis
 
-## 📁 Project Structure
+### Voice Controlled Personal AI Assistant • Python • Node.js
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=00F7FF&center=true&vCenter=true&width=900&lines=AI+Jarvis+Assistant;Voice+Controlled+Automation;Python+%7C+Node.js;Desktop+Assistant;Built+by+Priyanshu+Rai"/>
+
+<br>
+
+<img src="https://img.shields.io/github/stars/ipriyxtech-svg/ai-jarvis?style=for-the-badge"/>
+<img src="https://img.shields.io/github/forks/ipriyxtech-svg/ai-jarvis?style=for-the-badge"/>
+<img src="https://img.shields.io/github/license/ipriyxtech-svg/ai-jarvis?style=for-the-badge"/>
+<img src="https://img.shields.io/github/last-commit/ipriyxtech-svg/ai-jarvis?style=for-the-badge"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js"/>
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Voice%20Assistant-FF5722?style=for-the-badge"/>
+
+</div>
+
+---
+
+# 🤖 About
+
+**AI Jarvis** is a voice-controlled personal assistant developed using **Python** and **Node.js**. It continuously listens for the wake word **"Jarvis"**, understands voice commands, and performs desktop automation tasks such as launching applications, opening websites, locking the screen, and more.
+
+The project follows a modular client-server architecture for scalability and future AI integrations.
+
+---
+
+# ✨ Features
+
+- 🎙 Wake Word Detection ("Jarvis")
+- 🗣 Voice Command Recognition
+- 💻 Desktop Automation
+- 🌐 Open Websites
+- 📂 Launch Applications
+- 🔒 Lock Screen Support
+- ⚡ Always Listening Mode
+- 🖥 Client–Server Architecture
+- 📱 Mobile Extension Ready
+- 🔐 Confirmation for Critical Commands
+
+---
+
+# 🛠 Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=python,nodejs,javascript,git,github,vscode"/>
+
+</p>
+
+---
+
+# 🏗 Architecture
+
+```text
+          User Voice
+               │
+               ▼
+      Wake Word Detection
+               │
+               ▼
+      Speech Recognition
+               │
+               ▼
+      Intent Detection
+               │
+               ▼
+     Node.js AI Server
+               │
+               ▼
+ Desktop Command Execution
 ```
-Ai/
-├── server/          # Central Node.js brain (API server)
-├── pc-client/       # Windows always-listening Jarvis client
+
+---
+
+# 📂 Project Structure
+
+```text
+ai-jarvis/
+
 ├── config/          # Central allowlisted commands configuration
 ├── mobile-app/      # Android integration notes
-└── voice/           # Voice pipeline documentation
+├── pc-client/       # Windows always-listening Jarvis client
+├── server/          # Central Node.js brain (API server)
+├── voice/           # Voice pipeline documentation
+└── README.md
 ```
 
-## 🚀 Quick Start (Windows)
+---
 
-### Prerequisites
-- Python 3.x
-- Node.js (for server)
-- Microphone
+# 🚀 Installation
 
-### 1) PC Client Setup
+```bash
+git clone https://github.com/ipriyxtech-svg/ai-jarvis.git
 
-```powershell
-cd C:\Users\Priyanshu\Desktop\Ai\pc-client
-copy .\config.example.json .\config.json
-.\.venv\Scripts\python -m pip install -r requirements.txt
-.\.venv\Scripts\python -u jarvis.py
+cd ai-jarvis
 ```
 
-### 2) Speak Commands
+### Install Python Dependencies
 
-**Wake word:** `jarvis`
+```bash
+cd pc-client
+pip install -r requirements.txt
+```
 
-**Command examples:**
-- `jarvis open chrome`
-- `jarvis open explorer`
-- `jarvis open youtube lofi songs`
-- `jarvis open vs code`
-- `jarvis lock screen`
+### Install Node.js Dependencies
 
-**Safety features:**
-- Non-destructive commands auto-run
-- Destructive commands (`restart`, `shutdown`) always require confirmation
-
-## 🔧 Optional Server Setup
-
-```powershell
-cd C:\Users\Priyanshu\Desktop\Ai\server
+```bash
+cd server
 npm install
-npm run start
+
+npm start
 ```
 
 The server runs on `http://localhost:8787` and provides:
@@ -57,68 +124,80 @@ The server runs on `http://localhost:8787` and provides:
 - Intent recognition API
 - Command dispatch system
 
-## ⚙️ Configuration
+### Run Desktop Client
 
-### PC Client Config (`pc-client/config.json`)
-```json
-{
-  "wakeWord": "jarvis",
-  "wakeEnabled": true,
-  "wakeWindowSeconds": 10,
-  "listenSeconds": 2.5,
-  "safeMode": true,
-  "autoAllowSafeCommands": true,
-  "enableTTS": true,
-  "serverHttpUrl": "http://localhost:8787"
-}
+```bash
+cd pc-client
+python jarvis.py
 ```
 
-### Commands Config (`config/commands.json`)
-Central command definitions with safety levels and synonyms. Add custom commands here.
+---
 
-## 🎤 Supported Commands
+# 🎤 Sample Commands
 
-### Application Control
-- **Open:** chrome, brave, vscode, explorer, notepad, calculator, telegram, youtube, google
-- **Close:** chrome, brave, vscode, explorer, notepad, calculator, telegram
+```text
+Jarvis open Chrome
 
-### System Commands
-- `lock screen` - Lock your PC
-- `restart` - Restart system (requires confirmation)
-- `shutdown` - Shutdown system (requires confirmation)
+Jarvis open VS Code
 
-## 🔒 Safety Features
+Jarvis open YouTube
 
-- **Safe Mode:** Enabled by default
-- **Auto-allow:** Safe commands run automatically
-- **Confirmation:** Destructive commands require manual approval
-- **Allowlist:** Only configured commands can be executed
+Jarvis open Explorer
 
-## 📦 Dependencies
+Jarvis lock screen
+```
 
-### PC Client
-- `sounddevice` - Audio input/output
-- `vosk` - Speech recognition
-- `pyttsx3` - Text-to-speech
-- `requests` - HTTP client
-- `numpy` - Numerical operations
+---
 
-### Server
-- `express` - Web framework
-- `cors` - Cross-origin support
+# 🚀 Future Improvements
 
-## 🛠️ Development
+- 🤖 LLM Integration (ChatGPT / Gemini)
+- 🧠 Offline AI Model
+- 🌍 Multi-language Support
+- 📱 Android Companion App
+- ☁ Cloud Synchronization
+- 🏠 Smart Home Integration
+- 📧 Email & Calendar Automation
 
-### Adding New Commands
-1. Edit `config/commands.json`
-2. Add command with synonyms and safety level
-3. Restart pc-client
+---
 
-### Custom Wake Words
-Edit `wakeWord` in `pc-client/config.json`
+# 💡 Use Cases
 
-## 📝 Notes
+- Personal Productivity
+- Desktop Automation
+- Voice Controlled Computing
+- Smart Assistant
+- AI Experiments
+- Accessibility Support
 
-- Voice model: Vosk small English model (0.15)
-- Wake window: 10 seconds after wake word detection
-- Listen duration: 2.5 seconds per command
+---
+
+# 👨‍💻 Developer
+
+## Priyanshu Rai
+
+💻 Full Stack Developer
+
+🤖 AI / Machine Learning Engineer
+
+⛓ Blockchain & Web3 Developer
+
+☁ Cloud & DevOps Enthusiast
+
+🌐 Portfolio
+
+https://portfolio-theta-gold-qbsedt4h1o.vercel.app
+
+🐙 GitHub
+
+https://github.com/ipriyxtech-svg
+
+---
+
+<div align="center">
+
+## ⭐ If you found this project useful, give it a Star ⭐
+
+Made with ❤️ by **Priyanshu Rai**
+
+</div>
